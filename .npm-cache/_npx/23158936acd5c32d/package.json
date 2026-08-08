@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "surge": "^0.41.2"
+  },
+  "_npx": {
+    "packages": [
+      "surge"
+    ]
+  }
+}

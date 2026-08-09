@@ -1,5 +1,7 @@
 # Harsha S Rao | AI & Data Science Engineer Portfolio 🚀
 
+🌐 **Live Portfolio Website**: [https://harshasraoportofolio.netlify.app/](https://harshasraoportofolio.netlify.app/)
+
 Welcome to the official repository of **Harsha S Rao**'s personal developer portfolio website.
 
 This website showcases my background as a **Bachelor of Engineering Student in Artificial Intelligence & Data Science** at *A J Institute of Engineering and Technology (AJIET)*, Mangaluru, alongside my projects, AWS Cloud internship experience, certifications, and technical skills.
@@ -70,21 +72,19 @@ harsha-portfolio/
 
 ---
 
-## 🚀 Live Deployment Options
+## 🚀 Live Website & Deployment
 
-### GitHub Pages
-1. Push this repository to GitHub (`harshasrao584-source/portfolio`).
-2. Go to **Settings** -> **Pages**.
-3. Select **Branch: main** -> `/ (root)` -> Click **Save**.
-4. Live site URL: `https://harshasrao584-source.github.io/portfolio`
+- 🌐 **Live Portfolio Link**: [https://harshasraoportofolio.netlify.app/](https://harshasraoportofolio.netlify.app/)
 
-### Netlify Drop
-Drag and drop this project folder into [app.netlify.com/drop](https://app.netlify.com/drop) for instant live link creation.
+### Netlify Deployment
+The portfolio is deployed and hosted on Netlify:
+👉 **[https://harshasraoportofolio.netlify.app/](https://harshasraoportofolio.netlify.app/)**
 
 ---
 
 ## 📬 Contact Harsha S Rao
 
+- **Portfolio**: [harshasraoportofolio.netlify.app](https://harshasraoportofolio.netlify.app/)
 - **Email**: [harshasrao584@gmail.com](mailto:harshasrao584@gmail.com)
 - **Mobile**: +91 9353181958
 - **LinkedIn**: [linkedin.com/in/harsha-s-rao](https://www.linkedin.com/in/harsha-s-rao)

@@ -56,7 +56,7 @@ harsha-portfolio/
 
 1. **Clone or Download** this repository:
    ```bash
-   git clone https://github.com/harshasrao584-source/portfolio.git
+   git clone https://github.com/harshasrao1/portfolio.git
    ```
 
 2. **Navigate** into the directory:
